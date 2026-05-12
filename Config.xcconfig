@@ -4,7 +4,7 @@ APP_BUILD_NUMBER = 1
 COPYRIGHT_NOTICE =
 DEVELOPER_TEAM = ##TEAM_ID##
 BUNDLE_IDENTIFIER = ru.artpancreas.$(DEVELOPMENT_TEAM).FreeAPS
-APP_GROUP_ID = group.com.$(DEVELOPMENT_TEAM).loopkit.LoopGroup
+APP_GROUP_ID = group.org.nightscout.$(DEVELOPMENT_TEAM).iaps.iaps-app-group
 
 //Default App Icon, displayed at first installation.
 APP_ICON = appIcon1
